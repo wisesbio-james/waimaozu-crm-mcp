@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "waimaozu-crm": {
+      "url": "https://waimaozu.com/crm/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_WAIMAOZU_API_KEY"
+      }
+    }
+  }
+}
