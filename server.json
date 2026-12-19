@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.waimaozu/waimaozu-crm",
+  "title": "Waimaozu CRM",
+  "description": "Foreign-trade B2B lead CRM: search, create and update leads, log follow-ups, push patrol reports.",
+  "version": "1.0.0",
+  "websiteUrl": "https://waimaozu.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://waimaozu.com/crm/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer API key generated in Waimaozu CRM Settings > API Keys. Guide: https://waimaozu.com/docs/api-key",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
